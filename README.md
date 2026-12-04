@@ -34,6 +34,10 @@ A high-level introduction to an experimental learning-rate control system, showi
 
 A structured collection of C++ exercises reinforcing language fundamentals, memory management, object-oriented programming, templates, STL, and exception handling.
 
+### [P6 — OSI Networking Lab](projects/p6-osi-networking-lab)
+
+A practical exploration of the OSI model and TCP/IP networking through C++ socket programming, network traffic analysis, and embedded hardware integration.
+
 ---
 
 Thank you for visiting my portfolio.
