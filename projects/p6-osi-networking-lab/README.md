@@ -128,6 +128,13 @@ Please Do Not Throw Sausage Pizza Away.
 
 ## Conceptual Learning Aids
 
+### OSI Moving, Inc.
+
+A unified moving company analogy for understanding OSI and TCP/IP, grounded in firsthand experience with military household goods transportation.
+
+- [Read the analogy](OSI_Moving_Inc.md)
+- [Printable reference (PDF)](OSI_Moving_Inc.pdf)
+
 ---
 
 ## Training Objectives
