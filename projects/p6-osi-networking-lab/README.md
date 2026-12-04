@@ -126,6 +126,10 @@ Please Do Not Throw Sausage Pizza Away.
 
 ---
 
+## Conceptual Learning Aids
+
+---
+
 ## Training Objectives
 
 - Seven-layer architecture and responsibilities
