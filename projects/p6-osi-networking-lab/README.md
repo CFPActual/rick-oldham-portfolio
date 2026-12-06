@@ -151,6 +151,10 @@ A unified moving company analogy for understanding OSI and TCP/IP, grounded in f
 - Network error handling and troubleshooting
 - Practical integration of previously learned C++ concepts
 
+[Networking Curriculum — Rev. 2 (PDF)](revised_curriculum.pdf)
+
+A three-phase training roadmap progressing from conceptual foundations to software implementation and hardware integration.
+
 ---
 
 ## Laboratory Hardware
