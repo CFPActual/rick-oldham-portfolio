@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img">
+<title>Reply · source MAC B learned</title>
+<rect width="700" height="420" rx="15" fill="#111820"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#45da90"/></marker></defs>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#f4f7fb">
+<rect x="30" y="34" width="240" height="70" rx="10" fill="#1c2935" stroke="#568dff" stroke-width="2"/>
+<text x="150.0" y="62" font-size="19" font-weight="bold">Alienware</text><text x="150.0" y="85" font-size="15">MAC A</text>
+<rect x="430" y="34" width="240" height="70" rx="10" fill="#1c2935" stroke="#22b8b0" stroke-width="2"/>
+<text x="550.0" y="62" font-size="19" font-weight="bold">BZ790</text><text x="550.0" y="85" font-size="15">MAC B</text>
+<rect x="230" y="315" width="240" height="70" rx="10" fill="#1c2935" stroke="#f3a23b" stroke-width="2"/>
+<text x="350.0" y="343" font-size="19" font-weight="bold">STM32</text><text x="350.0" y="366" font-size="15">MAC C</text>
+<rect x="70" y="170" width="560" height="92" rx="12" fill="#202d3a" stroke="#899bad" stroke-width="2"/>
+<text x="350" y="198" font-size="19" font-weight="bold">Ethernet switch</text>
+<rect x="131" y="214" width="38" height="28" rx="5" fill="#15231e" stroke="#45da90"/><text x="150" y="233" font-size="15">1</text>
+<rect x="531" y="214" width="38" height="28" rx="5" fill="#15231e" stroke="#45da90"/><text x="550" y="233" font-size="15">2</text>
+<rect x="331" y="214" width="38" height="28" rx="5" fill="#15231e" stroke="#45da90"/><text x="350" y="233" font-size="15">3</text>
+<rect x="431" y="214" width="38" height="28" rx="5" fill="#15231e" stroke="#45da90"/><text x="450" y="233" font-size="15">4</text>
+<path d="M150 104 V170" fill="none" stroke="#526779" stroke-width="3"/>
+<path d="M550 104 V170" fill="none" stroke="#526779" stroke-width="3"/>
+<path d="M350 262 V315" fill="none" stroke="#526779" stroke-width="3"/>
+<path d="M550 104 V142 H550 V170" fill="none" stroke="#45da90" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M150 170 V104" fill="none" stroke="#45da90" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="350" y="407" font-size="14" fill="#b8c7d6">Reply · source MAC B learned</text>
+</g></svg>
