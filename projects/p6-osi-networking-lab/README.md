@@ -137,6 +137,12 @@ A unified moving company analogy for understanding OSI and TCP/IP, grounded in f
 
 ---
 
+### Phase I — Networking Reference
+
+- [Conceptual lesson library](phase-1-reference/README.md)
+
+---
+
 ## Training Objectives
 
 - Seven-layer architecture and responsibilities
